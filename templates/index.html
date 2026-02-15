@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum App</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>text 1</h1>
+
+    <form method="POST">
+        <div class="row">
+            <label>val1</label>
+            <input type="number" name="num1" placeholder="Enter value" required>
+        </div>
+
+        <div class="row">
+            <label>val2</label>
+            <input type="number" name="num2" required>
+        </div>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if result is not none %}
+        <div class="result">
+            output: {{ result }}
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
